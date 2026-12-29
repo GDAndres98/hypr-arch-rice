@@ -1,0 +1,17 @@
+# Home Assistant for the Echo voice assistant (arch-journal#8).
+# Settings, accounts and API keys live in ~/homeassistant, outside this repo.
+[Unit]
+Description=Home Assistant
+
+[Container]
+ContainerName=homeassistant
+Image=ghcr.io/home-assistant/home-assistant:stable
+Network=host
+Volume=%h/homeassistant:/config
+Volume=/etc/localtime:/etc/localtime:ro
+
+[Service]
+Restart=on-failure
+
+[Install]
+WantedBy=default.target
