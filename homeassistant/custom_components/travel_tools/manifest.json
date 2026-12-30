@@ -3,7 +3,7 @@
   "name": "Travel tools (travel time between places)",
   "version": "0.1.0",
   "codeowners": [],
-  "dependencies": ["zone"],
+  "dependencies": ["zone", "calendar"],
   "documentation": "https://github.com/home-assistant/core",
   "iot_class": "cloud_polling",
   "requirements": []

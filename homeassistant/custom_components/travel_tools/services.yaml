@@ -16,3 +16,27 @@ travel_time:
         number:
           min: 0
           max: 1440
+time_to_event:
+  fields:
+    entity_id:
+      required: true
+      selector:
+        entity:
+          domain: calendar
+    date:
+      example: "2026-12-31"
+      selector:
+        text:
+    title:
+      example: "reunión"
+      selector:
+        text:
+    time:
+      example: "15:00"
+      selector:
+        text:
+    origin:
+      example: "casa"
+      default: "casa"
+      selector:
+        text:
