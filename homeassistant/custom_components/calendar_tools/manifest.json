@@ -1,0 +1,10 @@
+{
+  "domain": "calendar_tools",
+  "name": "Calendar tools (find, update, delete events)",
+  "version": "0.1.0",
+  "codeowners": [],
+  "dependencies": ["calendar"],
+  "documentation": "https://github.com/home-assistant/core",
+  "iot_class": "calculated",
+  "requirements": []
+}

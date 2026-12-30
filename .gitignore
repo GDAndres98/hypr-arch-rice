@@ -17,3 +17,6 @@ xkb/
 
 # fontconfig writes a .uuid marker into font folders it scans. Not config.
 .uuid
+
+# Python bytecode (Home Assistant custom components)
+__pycache__/

@@ -1,0 +1,57 @@
+delete_event:
+  fields:
+    entity_id:
+      required: true
+      selector:
+        entity:
+          domain: calendar
+    date:
+      required: true
+      example: "2026-12-30"
+      selector:
+        text:
+    title:
+      required: true
+      example: "cita medica"
+      selector:
+        text:
+    time:
+      example: "15:00"
+      selector:
+        text:
+update_event:
+  fields:
+    entity_id:
+      required: true
+      selector:
+        entity:
+          domain: calendar
+    date:
+      required: true
+      example: "2026-12-30"
+      selector:
+        text:
+    title:
+      required: true
+      example: "cita medica"
+      selector:
+        text:
+    time:
+      example: "15:00"
+      selector:
+        text:
+    new_title:
+      selector:
+        text:
+    new_start:
+      example: "2026-12-31 10:00"
+      selector:
+        text:
+    new_end:
+      example: "2026-12-31 11:00"
+      selector:
+        text:
+    new_description:
+      selector:
+        text:
+          multiline: true
