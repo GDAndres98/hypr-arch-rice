@@ -1,0 +1,18 @@
+travel_time:
+  fields:
+    origin:
+      required: true
+      example: "casa"
+      selector:
+        text:
+    destination:
+      required: true
+      example: "Aeropuerto El Dorado"
+      selector:
+        text:
+    leave_in_minutes:
+      example: 30
+      selector:
+        number:
+          min: 0
+          max: 1440
