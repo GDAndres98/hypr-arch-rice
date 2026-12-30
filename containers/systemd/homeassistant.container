@@ -10,6 +10,7 @@ Network=host
 Volume=%h/homeassistant:/config
 Volume=/etc/localtime:/etc/localtime:ro
 Volume=%h/dotfiles/homeassistant/custom_components/calendar_tools:/config/custom_components/calendar_tools:ro
+Volume=/data/backups/homeassistant:/config/backups
 
 [Service]
 Restart=on-failure
